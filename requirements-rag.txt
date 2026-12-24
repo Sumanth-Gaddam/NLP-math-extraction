@@ -1,0 +1,6 @@
+-r requirements.txt
+accelerate==1.16.0
+bitsandbytes==0.51.0
+transformers==5.27.1
+torch==2.11.0+cu128
+--extra-index-url https://download.pytorch.org/whl/cu128

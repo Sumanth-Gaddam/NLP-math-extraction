@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use ASTRA, please cite this software."
+type: software
+title: ASTRA
+version: "28"
+authors:
+  - given-names: Venkata Sai Sumanth
+    family-names: Gaddam
+license: MIT
+keywords:
+  - equation extraction
+  - mathematical information retrieval
+  - symbol definitions
+  - arXiv

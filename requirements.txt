@@ -1,0 +1,10 @@
+beautifulsoup4==4.15.0
+click==8.5.1
+fonttools==4.69.1
+latex2mathml==3.78.1
+lxml==5.4.0
+numpy==2.5.5
+pylatexenc==2.11
+pymupdf==1.28.2
+spacy==3.8.11
+pytest==9.2.0

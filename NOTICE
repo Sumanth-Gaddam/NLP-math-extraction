@@ -1,0 +1,15 @@
+ASTRA
+Copyright 2026 Venkata Sai Sumanth Gaddam
+
+The arXiv papers referenced in data/papers_manifest.csv are not included.
+Each remains under its own licence. The manifest records the licence labels
+displayed in the saved HTML for the registered versions.
+
+examples/equations.json contains six ASTRA output records adapted from
+papers under CC BY 4.0. Each record identifies its authors, title, versioned
+arXiv link and licence. ASTRA selected and reformatted the excerpts and
+attached equation identifiers and paper-scoped definitions. The paper-derived
+material remains under CC BY 4.0.
+
+ASTRA's code and original documentation are released under the MIT licence.
+See LICENSE. Dependencies and model weights carry their own terms.

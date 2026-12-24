@@ -1,0 +1,11 @@
+# Methodology
+
+The ordered corpus follows the recorded 50-paper selection with seed 120. ASTRA identifies native display groups in arXiv HTML, ranks eligible displays with structural and contextual signals, and retains up to 25 per paper. The uncapped inventory remains available to resolve equation references so a dropped display cannot donate its context to a retained one.
+
+Equation explanations are contiguous source sentences or sets of source sentences with replayable spans. Equation names require explicit naming evidence. Definitions attach to a written symbol within a paper. Exact notation and valid source offsets establish candidate identity. The v28 recovery gate uses spaCy dependency analysis to verify grammatical attachment or reverse denotation. It abstains on generic fragments, ambiguous ownership, negation and unsupported syntactic relations. A global symbol key can have different paper-scoped meanings.
+
+The definition development set contains 459 cases, of which 291 are answerable and 168 are labelled NONE. Precision divides strict lexical matches by emitted predictions. Recall divides strict matches by answerable cases. F1 uses the harmonic mean. Partial agreement is recorded separately. A NONE false positive is any prediction for a case labelled NONE. The development gates compare against the accepted baseline and favour precision and abstention when a broader method yields additional errors. [Experiment history](EXPERIMENTS.md)
+
+The archived relation model computes structural, symbol and text features. The selected HTML scorer uses raw tuple overlap for positive scores and a structural opposition rule for signed scores. The 100-pair reference includes student-confirmed AI-assisted judgments. It measures agreement with those judgments.
+
+The RAG study uses eight questions with a paired with-context and no-context condition. Context includes retrieved equations and meanings from the same papers. The recorded protocol contains 16 executions. The release runner can prepare prompts independently and generate fresh answers with a local model. Historical answers and their manual judgments are outside the repository. The Qwen model participates only in RAG generation.

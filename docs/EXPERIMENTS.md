@@ -1,0 +1,15 @@
+# Experiment history
+
+The table reports strict lexical definition agreement on development evidence. Percentages refer to each row's evaluation policy. The v16 and v20 values are pooled out-of-fold results. The v26 values are for the broad candidate evaluated with the original evaluator, as reported alongside v23–v28. A separate paper-disjoint v26 variant appears in `experiments/definition_recovery_v26/METRICS.json`.
+
+| Version | Idea | Precision | Recall | F1 | NONE false positives | Promoted | Reason | Source evidence |
+| --- | --- | ---: | ---: | ---: | ---: | --- | --- | --- |
+| v16 | Recover definitions from pooled candidates with paper-grouped policy selection | 74.76% | 26.46% | 39.09% | 1 | No | Precision fell below baseline and F1 declined. | `experiments/definition_recovery_v16/RESULTS.json` (`oof`) |
+| v20 | Test span boundaries, ownership, expanded constructions and context in leave-one-paper-out selection | 74.51% | 26.12% | 38.68% | 1 | No | Precision and F1 fell below baseline while NONE errors stayed level. | `experiments/contextual_definitions_v20/PAPER_GROUPED_VALIDATION.json` (`pooled`) and `STEP41B_README.md` |
+| v23 | Retain accepted definitions and integrate source-span explanation extraction | 75.49% | 26.46% | 39.19% | 1 | Yes, as the v28 baseline | Retained the 424 baseline definitions and integrated the v22 explanations. | `experiments/final_integrated_v28/DEFINITION_METRICS.json` (`baseline`) and `experiments/final_hybrid_v23/EXTRACTION_METRICS.json` |
+| v25 | Expand and rerank the source-backed definition pool | 68.53% | 33.68% | 45.16% | 6 | No | Higher recall and F1 came with failures at the precision and NONE false-positive gates. | `experiments/definition_recovery_v25/METRICS.json` and `experiments/final_integrated_v28/report_12.tex` |
+| v26 | Recover more definitions using span quality, ownership and candidate ranking | 69.93% | 36.77% | 48.20% | 7 | No | The broad policy failed both the precision and NONE false-positive gates. Its candidate evidence informed v28. | `experiments/final_integrated_v28/report_12.tex` and `experiments/final_integrated_v28/DEFINITION_METRICS.json` |
+| v27 | Intermediate definition-recovery variant. Policy details not recovered. | 69.03% | 26.80% | 38.61% | 4 | No | It failed the precision and NONE false-positive gates and reduced F1. | `experiments/final_integrated_v28/report_12.tex` |
+| v28 | Apply dependency verification and ambiguity filters to archived v26 proposals | 76.85% | 28.52% | 41.60% | 1 | Yes, final selected policy | Precision, recall and F1 improved over v23 with one NONE false positive. | `experiments/final_integrated_v28/DEFINITION_METRICS.json` (`experimental`) and `experiments/final_integrated_v28/report_12.tex` |
+
+Evidence paths are relative to the original research workspace. The files are cited for auditability and are outside the public release. Promotion refers to selection in the research pipeline. The evidence records explicit development gates and states that automatic promotion and independent held-out validation did not occur for the final definition-selection experiment.

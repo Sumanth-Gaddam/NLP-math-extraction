@@ -1,0 +1,161 @@
+[
+  {
+    "equation_id": "2205.13163-3",
+    "equation": "E(A) =E(A,V\\setminus A)\\cup E(A,*).",
+    "name": null,
+    "info": "For a given hypergraph $G=(V,E,w)$, $V$ represents the vertex set, $E$ represents the set of hyperedges, and $w$ is a function such that $w(e)$ is the natural logarithm of the tensor dimension size represented by the hyperedge $e\\in E$. … We use $E(A,B)$ to denote the set of hyperedges connecting two subsets $A,B$ of $V$ with $A\\cap B=\\emptyset$. … we illustrate $E(A,B),E(A,*)$ in Fig. 8. … For any set $A\\subseteq V$, we let … We use $G[A]=(A,E_{A},w)$ to denote a sub tensor network defined on $A\\subseteq V$, where $E_{A}$ contains all hyperedges in $E$ adjacent to any $v\\in A$. … Similarly, we define ${\\mathsf{cut}}_{G}(A,*)=\\sum_{e\\in E(A,*)}w(e)$, and define ${\\mathsf{cut}}_{G}(A)=\\sum_{e\\in E(A)}w(e)$, where $E(A)$ is expressed in (B.1).",
+    "symbols": [
+      "E",
+      "A",
+      "V"
+    ],
+    "paper_scoped_definitions": {
+      "E": "set of hyperedges",
+      "A": "logarithm of the contraction cost between a tensor",
+      "V": "vertex set"
+    },
+    "attribution": {
+      "authors": [
+        "Linjian Ma",
+        "Edgar Solomonik"
+      ],
+      "title": "Cost-efficient Gaussian tensor network embeddings for tensor-structured inputs",
+      "arxiv_url": "https://arxiv.org/abs/2205.13163v1",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "equation_id": "2205.13163-18",
+    "equation": "\\Theta\\left(\\sum_{j=1}^{N}s_{j}m+Nm^{2.5}\\right).",
+    "name": null,
+    "info": "and the sketching cost is … As we will show in Appendix E, sketching with tree tensor network embeddings yield an asymptotic cost of $\\Theta\\left(\\sum_{j=1}^{N}s_{j}m+Nm^{3}\\right).$ Therefore, Algorithm 1 is more efficient to sketch Kronecker product input data.",
+    "symbols": [
+      "\\Theta",
+      "j",
+      "N",
+      "s_{j}",
+      "m"
+    ],
+    "paper_scoped_definitions": {
+      "N": "tensor order",
+      "s_{j}": "size",
+      "m": "sketch size"
+    },
+    "attribution": {
+      "authors": [
+        "Linjian Ma",
+        "Edgar Solomonik"
+      ],
+      "title": "Cost-efficient Gaussian tensor network embeddings for tensor-structured inputs",
+      "arxiv_url": "https://arxiv.org/abs/2205.13163v1",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "equation_id": "2407.06797-15",
+    "equation": "z[i]=\\mathcal{N}(\\mu_{i},\\sigma_{i}^{2})",
+    "name": null,
+    "info": "Latent Sampling: For each component, samples are drawn as follows:",
+    "symbols": [
+      "z",
+      "i",
+      "\\mathcal{N}",
+      "\\mu_{i}",
+      "\\sigma_{i}"
+    ],
+    "paper_scoped_definitions": {
+      "z": "latent variables",
+      "\\mu_{i}": "mean"
+    },
+    "attribution": {
+      "authors": [
+        "Fotios Lygerakis",
+        "Elmar Rueckert"
+      ],
+      "title": "ED-VAE: Entropy Decomposition of ELBO in Variational Autoencoders",
+      "arxiv_url": "https://arxiv.org/abs/2407.06797v1",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "equation_id": "2407.06797-10",
+    "equation": "H[q_{\\phi}(z)]=0.5\\sum(1+\\log(\\sigma^{2}))",
+    "name": null,
+    "info": "The computation of the entropy and cross-entropy terms, critical for the ED-VAE model, is handled distinctively to ensure accurate representation and alignment with the model’s theoretical foundations. … For the traditional VAE, the entropy term is derived directly from the latent variable’s log-variance output by the encoder, representing the inherent uncertainty of the encoded representations. … Specifically, entropy is calculated using the formula: … where $\\sigma^{2}$ is the variance of the latent variables.",
+    "symbols": [
+      "H",
+      "q_{\\phi}",
+      "z",
+      "\\sigma"
+    ],
+    "paper_scoped_definitions": {
+      "z": "latent variables"
+    },
+    "attribution": {
+      "authors": [
+        "Fotios Lygerakis",
+        "Elmar Rueckert"
+      ],
+      "title": "ED-VAE: Entropy Decomposition of ELBO in Variational Autoencoders",
+      "arxiv_url": "https://arxiv.org/abs/2407.06797v1",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "equation_id": "2508.14183-8",
+    "equation": "\\eta = \\frac{P}{\\dot{Q_{h}}}.",
+    "name": null,
+    "info": "Quantities of interest–\nAssuming weak coupling between the system and the reservoirs, the heat flux, power output, and efficiency of the SSD engine are defined within the standard framework (working in natural units with $\\hbar=1$), following  [42]: … Then, by substituting the expressions for $\\hat{\\mathcal{H}}_{0}$, $\\hat{\\mathcal{V}}_{R}$, and $\\mathcal{L}_{h}[\\rho_{R}]$ into Eqs. (6)–(8), we can obtain the expressions for the power and efficiency of the heat engine.",
+    "symbols": [
+      "\\eta",
+      "P",
+      "\\dot{Q_{h}}"
+    ],
+    "paper_scoped_definitions": {
+      "P": "output power"
+    },
+    "attribution": {
+      "authors": [
+        "Tanmoy Pandit",
+        "Pritam Chattopadhyay",
+        "Kaustav Chatterjee",
+        "Varinder Singh"
+      ],
+      "title": "Relativistic Quantum Thermal Machine: Harnessing Relativistic Effects to Surpass Carnot Efficiency",
+      "arxiv_url": "https://arxiv.org/abs/2508.14183v1",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "equation_id": "2508.14183-1",
+    "equation": "x(\\tau)=(\\cosh{u},\\sinh{u},0,0)\\tau,",
+    "name": null,
+    "info": "In this work, we focus on reservoirs undergoing constant-velocity ($v$) trajectories parameterized by the rapidity $u$. … Specifically, we consider worldlines of the form [43, 44] … where $\\tau$ is the proper time and the associated velocity is $v=\\tanh u$.",
+    "symbols": [
+      "x",
+      "\\tau",
+      "u"
+    ],
+    "paper_scoped_definitions": {
+      "\\tau": "proper time",
+      "u": "rapidity of the cold bath"
+    },
+    "attribution": {
+      "authors": [
+        "Tanmoy Pandit",
+        "Pritam Chattopadhyay",
+        "Kaustav Chatterjee",
+        "Varinder Singh"
+      ],
+      "title": "Relativistic Quantum Thermal Machine: Harnessing Relativistic Effects to Surpass Carnot Efficiency",
+      "arxiv_url": "https://arxiv.org/abs/2508.14183v1",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  }
+]
